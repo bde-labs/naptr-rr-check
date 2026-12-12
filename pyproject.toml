@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naptr-rr-check"
+version = "0.1.0"
+description = "Check one saved NAPTR line for order, preference, flags, and replacement."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "naptr", "rdata", "rfc3403", "checker", "offline"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/naptr-rr-check"
+Issues = "https://github.com/bde-labs/naptr-rr-check/issues"
+
+[project.scripts]
+naptr-rr-check = "naptr_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["naptr_rr_check"]
