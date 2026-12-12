@@ -1,0 +1,1 @@
+NAPTR 100 10 "ab" "" "zz" printer.example.
